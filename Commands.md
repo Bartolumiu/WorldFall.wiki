@@ -7,4 +7,5 @@ The commands available for this plugin are the following:
 * `/worldfall stop`: Stops WorldFall `*`
 
 `* Needs specific permissions`
+<br>
 NOTE: All commands are aliased as `/wf` for ease of use.
