@@ -5,6 +5,9 @@ The commands available for this plugin are the following:
 * `/worldfall status`: Check WorldFall status (Active or inactive)
 * `/worldfall start`: Starts WorldFall `*`
 * `/worldfall stop`: Stops WorldFall `*`
+* `/worldfall scoreboard enable`: Activates the ingame scoreboard `*`
+* `/worldfall scoreboard disable`: Deactivates the ingame scoreboard `*`
+* `/worldfall reload`: Reloads the config `*`
 
 `* Needs specific permissions`
 <br>
